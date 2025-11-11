@@ -1,0 +1,61 @@
+.main{
+    border: 1px solid black;
+    display: flex;
+}
+.sub_side{
+    border: 1px solid black;
+    width: 20%;    
+}
+.sub_product{
+    margin: 3px;
+    border: 1px solid black;
+    width: 80%;
+  
+}
+.min_prod{
+    margin: 3px;
+    border: 1px solid black;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.items{
+    width:26% ;
+    padding: 20px;
+    margin: 10px;
+   
+    border-radius: 20px;    
+    box-shadow: 0px 5px 7px rgb(172, 112, 112);
+    transition:transform 0.5s ease ;
+}
+
+.items:hover{
+    transform: scale(1.03);
+}
+
+.items img{
+    width: 100%;
+    height: 200px;
+    border-radius: 10px 10px  0px 0px;
+}
+img:hover{
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.items span{
+    background-color: red;
+    color: white;
+    margin: 5px;
+    padding: 6px 11px;
+    position: absolute;
+    border-radius: 10px;
+    z-index: 2;
+}
+
+.fa-shopping-cart:hover{
+    color: green;
+}
+.fa-heart:hover{
+    color:red;
+}

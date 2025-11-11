@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-decoration: none;
+        }
+
+        #mya{
+            text-decoration: none;
+        }
+
+        nav{
+            background-color: #f18484;
+            height: 40px;
+            padding: 14px ;
+        }
+        
+            h3{
+                color: white;
+                /* font-size: 20px; */
+                font-weight: bold;
+               padding-bottom:25px ;
+                float: left;
+            }
+            #mya{
+                float: left;
+    color: white;
+    font-weight: bold;
+    padding: 14px 20px;
+    font-size: 20px;
+
+    position: relative;
+    transition: color 0.3s ease;
+            }
+
+            #mya:hover{
+                color: #000000;
+            }
+
+
+            #mya::after{
+                content: "";
+    position: absolute;
+    bottom: 9px;
+    left: 20px;
+    width: 0%;
+    height: 2px;
+    background-color: rgba(184, 38, 38, 0.863);
+    transition: width 3s ease;
+
+            }
+            #mya:hover::after{
+                width: 60%;
+            }
+
+
+            #mybutton{
+                float: right;
+                padding: 6px 14px;
+                margin: 10px;
+                background-color: white;
+                color: #f18484;
+                border: 2px solid white;
+                border-radius: 10px;
+            }
+            #mybutton:hover{
+                background-color: transparent;
+                color: white;
+                border: 2px solid white;
+            }
+
+/* banner start */
+
+            .banner{
+                background-image: url(../images/img2.jpg);
+              width: 100%;
+              height: 550px;
+              background-position: center;
+              background-size: cover;
+                justify-content: center;
+                align-items: center;
+                display: flex;
+color: white;
+                position: relative;
+            }
+
+                .banner::before{
+                    content: "";
+                    position: absolute;
+                    left: -100%;
+                    height: 100%;
+                    width: 100%;
+                    background-color: #f7c3c3;
+                    opacity: 0.8;
+                    transition:left 3s ease ;
+                    z-index: 1;
+
+                }
+
+                .banner:hover::before{
+                    left: 0;
+                }
+
+            span{
+                font-size: 20px;
+                font-weight: bold;
+                font-family: 'Times New Roman', Times, serif;
+                z-index: 2;
+            }
+
+    </style>
+</head>
+<body>
+    <nav>
+
+        <h3>logo</h3>
+   
+        <a href="home.html" id="mya">home</a>
+        <a href="table.html" id="mya">Contact</a>
+        <a href="#" id="mya">about</a>
+        <a href="#" id="mya">service</a>
+        <a href="#" id="mya">login</a>
+        <a href="#" id="mya">faqs</a>
+        <button id="mybutton">submit</button>
+    </nav>
+
+    <div class="banner">
+
+       
+<span>Ecommerce</span>
+
+
+    </div>
+
+</body>
+</html>

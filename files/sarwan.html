@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="css/product.css">
+    <style>
+        *{
+            text-decoration: none;
+        }
+
+        #sarwan{
+            text-decoration: none;
+        }
+
+        nav{
+            background-color: #9ad844;
+            height: 40px;
+            padding: 14px ;
+        }
+        
+            h3{
+                color: rgb(7, 7, 7);
+                /* font-size: 20px; */
+                font-weight: bold;
+               padding-bottom:25px ;
+                float: left;
+            }
+            #sarwan{
+                float: left;
+    color: rgb(7, 7, 7);
+    font-weight: bold;
+    padding: 14px 20px;
+    font-size: 20px;
+
+    /* text-decoration: none; */
+    position: relative;
+    transition: color 0.3s ease;
+            }
+
+            #sarwan:hover{
+                color: #000000;
+            }
+            #sarwan::after{
+                content: "";
+
+    position: absolute;
+    bottom: 9px;
+    left: 20px;
+    width: 0%;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.863);
+    transition: width 0.3s ease;
+
+            }
+            #sarwan:hover::after{
+                width: 60%;
+            }
+            .mybutton{
+                float: right;
+                padding: 5px 12px;
+                margin: 10px;
+                background-color: white;
+                color: #8ff184;
+                border: 2px solid white;
+                border-radius: 10px;
+            }
+            .mybutton:hover{
+                background-color: transparent;
+                color: white;
+                border: 2px solid white;
+            }
+
+            .banner{
+                background-image: url(images/ecommerce\ 2.jpeg);
+                width: 100%;
+                height: 550px;
+                background-position: center;
+                background-size: cover;
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                color: black;
+                position: relative;
+            }
+            .banner::before{
+                content: "";
+                position: absolute;
+                left: -100%;
+                height: 100%;
+                width: 100%;
+                background-color: #c0f0bb;
+                opacity: 0.8;
+                transition: left 2s ease;
+                z-index: 1;
+            }
+            .banner:hover::before{
+                left: 0;
+            }
+
+            span{
+                font-size: 40px;
+                font-weight: bold;
+                font-family: 'Times New Roman', Times, serif;
+                z-index: 2;
+            }
+
+
+            .min_prod{
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+    </style>
+</head>
+<body>
+    <nav>
+
+        <h3>Logo</h3>
+        <a href="about.html" id="sarwan">home</a>
+        <a href="index.html" id="sarwan">Contact</a>
+        <a href="#" id="sarwan">About</a>
+        <a href="#" id="sarwan">Service</a>
+        <a href="#" id="sarwan">Login</a>
+        <a href="#" id="sarwan">Captcha</a>
+
+        <button class="mybutton">submit</button>
+    </nav>
+    <div class="banner">
+
+        <span>Welcome To Our Ecommerce Store</span>
+
+    </div>
+
+    <div class="main">
+        <div class="sub-side">
+            <ul>
+                <li>Dogs Hand Bag Pro</li>
+                <li>Dogs Leather Hand Bag</li>
+                <li>Dogs Normal Hand Bag</li>
+                <li>Dogs Simple Hand Bag</li>
+            </ul>
+        </div>
+         <div class="sub_product">
+            <div class="min_prod">
+                <!-- first -->
+                <div class="items">
+                    <span>new</span>
+                    <img src="../images/img2.jpg" alt="">
+                    <p>Dogs hand bag pro</p> 
+                    <div class="icon">
+                        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        <i class="fa fa-heart" aria-hidden="true"></i>
+                    </div>
+                </div>
+                 <!-- first end -->
+                    <!-- second -->
+                <div class="items">
+                    <span>new</span>
+                    <img src="images/DOG 1.jpeg" alt="">
+                    <p>dogs leater hand bag</p>
+                    <div class="icon">
+                        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        <i class="fa fa-heart" aria-hidden="true"></i>
+                    </div>
+                </div>
+                 <!-- second end --> 
+                   <!-- third -->
+                <div class="items">
+                    <span>new</span>
+                    <img src="images/DOG 2.jpeg" alt="">
+                    <p>dogs normal hand bag</p>
+                    <div class="icon">
+                        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        <i class="fa fa-heart" aria-hidden="true"></i>
+                    </div>
+                </div>
+                 <!-- third end -->
+                    <!-- fourth -->
+                <div class="items">
+                    <span>new</span>
+                    <img src="images/DOG 2.jpeg" alt="">
+                    <p>dogs simple hand bag</p>
+                    <div class="icon">
+                        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        <i class="fa fa-heart" aria-hidden="true"></i>
+                    </div>
+                </div>
+                 <!-- fourth end -->
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
